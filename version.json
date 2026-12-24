@@ -1,18 +1,16 @@
 {
- "version": "1.2.4",
- "file": "apk/Twistora-v1.2.4.apk",
- "sha256": "00c029aa9a2cd63306c864a88ab0b7661de65b7c6e17f6fd95a09bacc16e6eba",
- "size": 72463,
+ "version": "1.3.5",
+ "file": "apk/Twistora-v1.3.5.apk",
+ "sha256": "5775880c8ebabe3d358c3f82b55f9b472d42d383cd4c2538ddf2ac292b6bb49b",
+ "size": 75279,
  "notes": {
   "en": [
-   "New soft themes, dark mode, and your own picture behind the timer",
-   "Double turns now say which way to turn",
-   "The voice finishes each turn before the next one starts"
+   "Start here: 5 short lessons for your very first solve",
+   "15 more patterns, with pictures and a way back to solved"
   ],
   "tl": [
-   "Bagong mga theme na magaan sa mata, dark mode, at sarili mong picture sa timer",
-   "Sinasabi na kung saan iikot kapag dalawang beses",
-   "Tinatapos na ng boses ang bawat ikot bago ang susunod"
+   "Magsimula rito: 5 maikling lesson para sa una mong solve",
+   "15 pang pattern, may larawan at paraan para ibalik sa buo"
   ]
  }
 }
