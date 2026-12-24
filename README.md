@@ -1,2 +1,5 @@
-# twistora-download
-Download page for Twistora - cube timer, guides and camera scan. Made by VGD
+# Twistora
+
+Cube timer, step-by-step guides and camera scan for Android. Made by VGD.
+
+**Download page:** https://libraknows.github.io/twistora-download/

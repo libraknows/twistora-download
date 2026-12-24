@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twistora: cube timer, guides and camera scan</title>
+<meta name="description" content="Free Android app for cubers. Scan your 3x3 and see the next turns, time 20 puzzles and learn step by step. English and Tagalog. Made by VGD.">
+<meta property="og:title" content="Twistora">
+<meta property="og:description" content="Scan your cube, see the next turns, and time every solve. Works offline.">
+<link rel="icon" href="img/icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+:root{--blue:#0b4fd8;--sun:#ffd500;--ink:#14161b;--soft:#4d5563;--line:#dfe3ea;color-scheme:light}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.55 Rubik,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,6.2vw,64px);line-height:1.04;font-weight:800;text-wrap:balance}h2{font-size:clamp(27px,3.6vw,38px);line-height:1.12;font-weight:800;text-wrap:balance}h3{font-size:20px;line-height:1.25}
+.in{max-width:1120px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left))}
+.blue{background:var(--blue);color:#fff}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}.logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800}.logo img{width:44px;height:44px;border-radius:12px;border:2px solid rgba(255,255,255,.35)}
+.lang{display:flex;gap:4px}.lang button{font:inherit;font-size:15px;font-weight:500;min-height:44px;padding:0 13px;border:0;border-radius:12px;background:none;color:#fff;cursor:pointer}.lang button[aria-pressed=true]{background:#083a9f;font-weight:700}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-block:34px 0}.hero>div:first-child{display:flex;flex-direction:column;align-items:flex-start;gap:20px;padding-bottom:56px}.hero p{font-size:19px;max-width:32em}
+.get{display:inline-flex;flex-direction:column;justify-content:center;min-height:66px;padding:10px 30px;border-radius:18px;background:var(--sun);color:var(--ink);text-decoration:none;font-weight:800;font-size:20px;line-height:1.25}.get small{font-weight:400;font-size:14px}.get:hover{background:#ffe04a}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.blue a:focus-visible,.blue button:focus-visible{outline-color:#fff}
+.shots{position:relative;height:500px}.phone{position:absolute;width:min(62%,270px);border:9px solid var(--ink);border-radius:36px;overflow:hidden;background:var(--ink)}.phone img{display:block;width:100%;border-radius:27px}.shots .phone:first-child{left:0;top:74px}.shots .phone:last-child{right:0;top:0}
+section{padding-block:clamp(46px,7vw,84px)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,80px);align-items:center}.split .phone{position:static;width:min(100%,290px);margin-inline:auto}
+ol{margin:22px 0 0;padding:0;list-style:none;display:grid;gap:18px;counter-reset:s}ol li{counter-increment:s;display:grid;grid-template-columns:42px 1fr;gap:14px}ol li::before{content:counter(s);width:42px;height:42px;border-radius:11px;background:var(--ink);color:var(--sun);font-weight:800;font-size:19px;display:grid;place-items:center}ol p{color:var(--soft)}
+.sun{background:var(--sun)}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 44px;margin-top:30px}.facts h3{margin-bottom:6px}
+details{border-bottom:1px solid var(--line);padding-block:6px}summary{cursor:pointer;font-weight:700;min-height:48px;display:flex;align-items:center}details p{padding-bottom:16px;color:var(--soft);max-width:44em}
+footer{padding-block:34px 44px;display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}footer p{font-size:15px}
+@media(max-width:820px){.hero,.split{grid-template-columns:1fr}.hero>div:first-child{padding-bottom:0}.shots{height:430px;max-width:420px;width:100%;margin-inline:auto}.facts{grid-template-columns:1fr;gap:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="blue"><div class="in">
+<header><span class="logo"><img src="img/icon.svg" alt="">Twistora</span><div class="lang" role="group" aria-label="Language"><button id="en" aria-pressed="true">English</button><button id="tl" aria-pressed="false">Tagalog</button></div></header>
+<div class="hero"><div><h1 data-tl="I-scan ang cube. Alamin ang susunod na ikot.">Scan your cube. See the next turn.</h1><p data-tl="Timer, step-by-step na guide at camera scan para sa mga cube, sa iisang libreng Android app.">A timer, step-by-step guides and a camera scan for cubes, in one free Android app.</p>
+<a class="get" href="apk/Twistora-v1.1.3.apk"><span data-tl="I-download ang Twistora">Download Twistora</span><small><span class="ver">v1.1.3</span> · <span class="size">66 KB</span> · Android 8+</small></a></div>
+<div class="shots"><div class="phone"><img src="img/timer.webp" width="624" height="1350" alt="Twistora timer with a scramble, averages and the time for each step"></div><div class="phone"><img src="img/scan.webp" width="624" height="1350" alt="Scan result that says you are on step 2 and shows the turns"></div></div></div>
+</div></div>
+<section><div class="in split"><div><h2 data-tl="Hindi mo alam kung saan magsisimula? Ituturo ng app.">Not sure where to start? The app works it out.</h2>
+<ol><li><div><h3 data-tl="Ipakita ang anim na side">Show it the six sides</h3><p data-tl="Itapat ang 3x3 sa camera. Kusa itong mag-i-scan. Puwede ring ilagay ang kulay nang mano-mano.">Hold a 3x3 up to the camera and it scans by itself. You can also enter the colors by hand.</p></div></li>
+<li><div><h3 data-tl="Alamin kung nasaang step ka na">See which step you are on</h3><p data-tl="Halimbawa: tapos na ang white cross, white corners na ang susunod.">For example: the white cross is done, so white corners come next.</p></div></li>
+<li><div><h3 data-tl="Sundan ang gumagalaw na cube">Follow the moving cube</h3><p data-tl="Isa-isang ipapakita at bibigkasin ang ikot. Kung nagmamadali, piliin ang Just solve it.">Each turn is shown and read aloud. In a hurry? Pick Just solve it for a short solution.</p></div></li></ol></div>
+<div class="phone"><img loading="lazy" src="img/lesson.webp" width="624" height="1350" alt="Lesson for the middle layer with a 3D cube and its turns"></div></div></section>
+<section class="sun"><div class="in"><h2 data-tl="Para sa unang solve mo, at sa susunod mong best">For your first solve, and your next best time</h2><div class="facts">
+<div><h3 data-tl="20 puzzle sa timer">20 puzzles in the timer</h3><p data-tl="2x2 hanggang 7x7, Pyraminx, Megaminx, blindfolded at iba pa. May scramble, inspection, averages at graph.">2x2 to 7x7, Pyraminx, Megaminx, blindfolded and more, with scrambles, inspection, averages and a graph.</p></div>
+<div><h3 data-tl="Saan ka natatagalan?">Where are you slow?</h3><p data-tl="Hatiin ang solve sa Cross, F2L, OLL at PLL. Ituturo ng Twistora kung alin ang dapat sanayin.">Split a solve into Cross, F2L, OLL and PLL. Twistora points to the one to practice.</p></div>
+<div><h3 data-tl="Tatlong guide, anim na pattern">Three guides, six patterns</h3><p data-tl="Beginner 3x3, 2x2 at Simple CFOP, na may 3D cube na puwedeng ikutin.">Beginner 3x3, 2x2 and Simple CFOP, each with a 3D cube you can turn around.</p></div></div></div></section>
+<section><div class="in split" style="align-items:start"><div><h2 data-tl="Paano i-install">How to install</h2><ol><li><div><h3 data-tl="I-download ang APK">Download the APK</h3><p data-tl="Pindutin ang dilaw na button gamit ang Android phone mo.">Tap the yellow button on your Android phone.</p></div></li><li><div><h3 data-tl="Buksan ang file">Open the file</h3><p data-tl="Kung magtanong ang phone, payagan ang browser na mag-install ng app.">If your phone asks, allow your browser to install apps.</p></div></li><li><div><h3 data-tl="Pindutin ang Install">Tap Install</h3><p data-tl="Sasabihin ng Twistora kapag may bagong version.">Twistora tells you when a new version is ready.</p></div></li></ol></div>
+<div><h2 data-tl="Mga tanong">Questions</h2><div style="margin-top:14px"><details><summary data-tl="Kailangan ba ng internet?">Does it need the internet?</summary><p data-tl="Hindi. Offline ang timer, guide at scan. Ginagamit lang ang internet para tingnan kung may update.">No. The timer, guides and scan work offline. The internet is used only to look for updates.</p></details><details><summary data-tl="Saan napupunta ang camera at mga oras ko?">Where do my camera images and times go?</summary><p data-tl="Nasa phone mo lang. Walang account at walang ina-upload.">They stay on your phone. There is no account and nothing is uploaded.</p></details><details><summary data-tl="Mali ang nabasang kulay. Ano ang gagawin?">It read a color wrong. What now?</summary><p data-tl="Pindutin ang maling sticker para palitan. Mas tama ang basa sa maliwanag na lugar, lalo na sa pula at orange.">Tap the sticker to change it. Bright light helps, mostly with red and orange.</p></details></div></div></div></section>
+<footer class="blue"><div class="in" style="width:100%;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between"><div><strong>Twistora</strong><p data-tl="Gawa ng VGD">Made by VGD</p></div><a class="get" href="apk/Twistora-v1.1.3.apk"><span data-tl="I-download ang Twistora">Download Twistora</span></a></div></footer>
+<script>
+const parts=[...document.querySelectorAll('[data-tl]')];parts.forEach(e=>e.dataset.en=e.textContent);
+function lang(l){parts.forEach(e=>e.textContent=e.dataset[l]);document.documentElement.lang=l==='tl'?'fil':'en';for(const k of['en','tl'])document.getElementById(k).setAttribute('aria-pressed',k===l);try{localStorage.setItem('l',l)}catch(e){}}
+for(const k of['en','tl'])document.getElementById(k).onclick=()=>lang(k);try{if(localStorage.getItem('l')==='tl')lang('tl')}catch(e){}
+fetch('version.json',{cache:'no-store'}).then(r=>r.json()).then(v=>{if(!/^apk\/Twistora-v[\d.]+\.apk$/.test(v.file))return;document.querySelectorAll('.get').forEach(a=>a.href=v.file);document.querySelector('.ver').textContent='v'+v.version;document.querySelector('.size').textContent=Math.round(v.size/1024)+' KB'}).catch(()=>{});
+</script>
+</body>
+</html>

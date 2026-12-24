@@ -1,0 +1,16 @@
+{
+ "version": "1.1.3",
+ "file": "apk/Twistora-v1.1.3.apk",
+ "sha256": "a08f6d2d7626b14e061968aeede985ddaf3a676a142e692bbd43436e614d7903",
+ "size": 67079,
+ "notes": {
+  "en": [
+   "Twistora now tells you when a new version is ready",
+   "Check for updates any time in Settings"
+  ],
+  "tl": [
+   "Sasabihin na ng Twistora kapag may bagong version",
+   "Puwede kang tumingin ng update sa Settings"
+  ]
+ }
+}
