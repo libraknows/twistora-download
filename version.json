@@ -1,16 +1,22 @@
 {
- "version": "1.3.5",
- "file": "apk/Twistora-v1.3.5.apk",
- "sha256": "5775880c8ebabe3d358c3f82b55f9b472d42d383cd4c2538ddf2ac292b6bb49b",
- "size": 75279,
+ "version": "1.4.6",
+ "file": "apk/Twistora-v1.4.6.apk",
+ "sha256": "6577d653d179678d74735d08474fdbe6c86acccf61fc2ef781a8f5be1f708593",
+ "size": 91472,
  "notes": {
   "en": [
-   "Start here: 5 short lessons for your very first solve",
-   "15 more patterns, with pictures and a way back to solved"
+   "Trainer and Algorithms: all 57 OLL and 21 PLL cases",
+   "2-player race on one phone",
+   "History: all your solves, stats with a graph, and race results",
+   "Turn your phone sideways: Twistora now works in landscape",
+   "Clearer help on how to hold the cube and what R and L mean"
   ],
   "tl": [
-   "Magsimula rito: 5 maikling lesson para sa una mong solve",
-   "15 pang pattern, may larawan at paraan para ibalik sa buo"
+   "Trainer at Algorithms: lahat ng 57 OLL at 21 PLL",
+   "Laban ng dalawa sa iisang phone",
+   "History: lahat ng solve, stats na may graph, at resulta ng mga laban",
+   "Puwede nang ipahiga ang phone: may landscape na ang Twistora",
+   "Mas malinaw na tulong sa paghawak ng cube at sa R at L"
   ]
  }
 }
