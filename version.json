@@ -1,24 +1,22 @@
 {
- "version": "1.5.7",
- "file": "apk/Twistora-v1.5.7.apk",
- "sha256": "237c18f61b2d2111b6e4607559c6374a1f4dd678a97cf6fc2dee5ab4c353893d",
- "size": 110994,
+ "version": "1.6.8",
+ "file": "apk/Twistora-v1.6.8.apk",
+ "sha256": "071b7c6278b107574d524d49c68d5f4aff83b406bbfd2985d99539cc78765337",
+ "size": 117810,
  "notes": {
   "en": [
-   "Beginner Trainer: practice each step until you can do it without help",
-   "Daily challenge: one scramble a day, and count your days in a row",
-   "Goals, badges, and pictures of your times to share",
-   "Cube notation chart, with a picture and a moving cube for every letter",
-   "Start the Beginner guide with any base color",
-   "9 new patterns, 30 in all"
+   "2-look OLL and PLL: 16 cases that finish any last layer",
+   "All 41 F2L cases, with a trainer",
+   "Other ways to do the perms, and a chart that compares their turns",
+   "Race yourself: chase your best time, step by step",
+   "Stuck? The Timer can teach you the scramble you just mixed"
   ],
   "tl": [
-   "Beginner Trainer: sanayin ang bawat step hanggang kaya mo na nang walang tulong",
-   "Daily challenge: isang scramble bawat araw, bilang ang sunod-sunod na araw",
-   "Mga goal, badge, at picture ng oras mo na puwedeng ibahagi",
-   "Cube notation chart, may larawan at gumagalaw na cube ang bawat letra",
-   "Kahit anong base color, puwede na sa Beginner guide",
-   "9 na bagong pattern, 30 na lahat"
+   "2-look OLL at PLL: 16 na case na tatapos sa kahit anong huling layer",
+   "Lahat ng 41 F2L case, may trainer",
+   "Ibang paraan ng mga perm, at hambingan ng bilang ng ikot",
+   "Laban sa sarili: habulin ang best mo, bawat step",
+   "Hindi mabuo? Ituturo ng Timer ang scramble na kahahalo mo lang"
   ]
  }
 }
