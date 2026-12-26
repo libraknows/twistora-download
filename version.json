@@ -1,22 +1,20 @@
 {
- "version": "1.6.8",
- "file": "apk/Twistora-v1.6.8.apk",
- "sha256": "071b7c6278b107574d524d49c68d5f4aff83b406bbfd2985d99539cc78765337",
- "size": 117810,
+ "version": "1.7.9",
+ "file": "apk/Twistora-v1.7.9.apk",
+ "sha256": "4144416cc7d0abf702d252cb88a24a251cd272f25243d857b9fc8aa4d67b2b41",
+ "size": 668231,
  "notes": {
   "en": [
-   "2-look OLL and PLL: 16 cases that finish any last layer",
-   "All 41 F2L cases, with a trainer",
-   "Other ways to do the perms, and a chart that compares their turns",
-   "Race yourself: chase your best time, step by step",
-   "Stuck? The Timer can teach you the scramble you just mixed"
+   "Finger tricks: 3D hands show which finger does each turn",
+   "Show fingers on every PLL, OLL and 2-look case",
+   "See the hands from the front or the back, slow or fast, one turn at a time",
+   "Cross Trainer: plan the white cross, then see the shortest way"
   ],
   "tl": [
-   "2-look OLL at PLL: 16 na case na tatapos sa kahit anong huling layer",
-   "Lahat ng 41 F2L case, may trainer",
-   "Ibang paraan ng mga perm, at hambingan ng bilang ng ikot",
-   "Laban sa sarili: habulin ang best mo, bawat step",
-   "Hindi mabuo? Ituturo ng Timer ang scramble na kahahalo mo lang"
+   "Finger tricks: ipapakita ng 3D na kamay kung aling daliri ang iikot",
+   "Ipakita ang daliri sa bawat PLL, OLL at 2-look",
+   "Tingnan ang kamay mula sa harap o likod, mabagal o mabilis, isa-isang ikot",
+   "Cross Trainer: planuhin ang white cross, tapos tingnan ang pinakamaikling paraan"
   ]
  }
 }
