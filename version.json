@@ -1,22 +1,24 @@
 {
- "version": "1.4.6",
- "file": "apk/Twistora-v1.4.6.apk",
- "sha256": "6577d653d179678d74735d08474fdbe6c86acccf61fc2ef781a8f5be1f708593",
- "size": 91472,
+ "version": "1.5.7",
+ "file": "apk/Twistora-v1.5.7.apk",
+ "sha256": "237c18f61b2d2111b6e4607559c6374a1f4dd678a97cf6fc2dee5ab4c353893d",
+ "size": 110994,
  "notes": {
   "en": [
-   "Trainer and Algorithms: all 57 OLL and 21 PLL cases",
-   "2-player race on one phone",
-   "History: all your solves, stats with a graph, and race results",
-   "Turn your phone sideways: Twistora now works in landscape",
-   "Clearer help on how to hold the cube and what R and L mean"
+   "Beginner Trainer: practice each step until you can do it without help",
+   "Daily challenge: one scramble a day, and count your days in a row",
+   "Goals, badges, and pictures of your times to share",
+   "Cube notation chart, with a picture and a moving cube for every letter",
+   "Start the Beginner guide with any base color",
+   "9 new patterns, 30 in all"
   ],
   "tl": [
-   "Trainer at Algorithms: lahat ng 57 OLL at 21 PLL",
-   "Laban ng dalawa sa iisang phone",
-   "History: lahat ng solve, stats na may graph, at resulta ng mga laban",
-   "Puwede nang ipahiga ang phone: may landscape na ang Twistora",
-   "Mas malinaw na tulong sa paghawak ng cube at sa R at L"
+   "Beginner Trainer: sanayin ang bawat step hanggang kaya mo na nang walang tulong",
+   "Daily challenge: isang scramble bawat araw, bilang ang sunod-sunod na araw",
+   "Mga goal, badge, at picture ng oras mo na puwedeng ibahagi",
+   "Cube notation chart, may larawan at gumagalaw na cube ang bawat letra",
+   "Kahit anong base color, puwede na sa Beginner guide",
+   "9 na bagong pattern, 30 na lahat"
   ]
  }
 }
