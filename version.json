@@ -1,20 +1,18 @@
 {
- "version": "1.10.13",
- "file": "apk/Twistora-v1.10.13.apk",
- "sha256": "eb1d0e63c543cbe491b5575bcacd0610993c195669a09dd435590b1c88584407",
- "size": 693499,
+ "version": "1.11.14",
+ "file": "apk/Twistora-v1.11.14.apk",
+ "sha256": "4c2c2c8bb97d2b8d16fd8584c5803dbe49af4d1762b93b3faa0811ad82135f87",
+ "size": 695535,
  "notes": {
   "en": [
-   "Learn from scratch: seven steps from a mixed cube to a solved one, with questions about what you see",
-   "Set it up: put any algorithm on your solved cube, then practice it",
-   "Finger tricks: the voice now says the turn too, not only the finger",
-   "Tagalog voice: says \"itaas\" instead of \"iangat\""
+   "Meet Twisty: he solves a cube with you, from the letters to the last corner",
+   "Daisy first: an easier way to make the white cross",
+   "Learn from scratch: now plays like one video, with short lines, arrows and easier last steps"
   ],
   "tl": [
-   "Matuto mula sa umpisa: pitong hakbang mula magulo hanggang buo, may tanong kung ano ang nakikita mo",
-   "Ihanda ang case: ilagay sa buong cube ang kahit aling algorithm, saka i-practice",
-   "Finger tricks: sinasabi na rin ng boses ang ikot, hindi lang ang daliri",
-   "Boses na Tagalog: \"Itaas\" na ang sinasabi, hindi na \"iangat\""
+   "Kilalanin si Twisty: sasabayan ka niyang bumuo ng cube, mula sa mga letra hanggang sa huling corner",
+   "Daisy muna: mas madaling paraan para mabuo ang white cross",
+   "Matuto mula sa umpisa: parang isang video na, may maiikling linya, arrow, at mas madaling huling step"
   ]
  }
 }
