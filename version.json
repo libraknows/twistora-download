@@ -1,16 +1,16 @@
 {
- "version": "1.12.15",
- "file": "apk/Twistora-v1.12.15.apk",
- "sha256": "033f62f059d2f63dc4a10176f601a24f151d72f03518441aaad08316b8a7de69",
- "size": 696119,
+ "version": "1.13.16",
+ "file": "apk/Twistora-v1.13.16.apk",
+ "sha256": "5c9489743f8ed2e7eff88997be05f76849b875abc41775e7a5dda0027f30ea6a",
+ "size": 697079,
  "notes": {
   "en": [
-   "Twisty's own voice: he now sounds like a cartoon. Choose his voice in Settings",
-   "Speed buttons: a new speed works at once, with no wait"
+   "PLL chart: see what each side of the 21 perms looks like",
+   "Twisty's voice: he now sounds like a chipmunk. You can change it in Settings"
   ],
   "tl": [
-   "Sariling boses ni Twisty: parang cartoon na siya. Piliin ang boses niya sa Settings",
-   "Mga button ng bilis: gumagana agad ang bagong bilis, walang hintay"
+   "PLL chart: tingnan ang itsura ng bawat side ng 21 perm",
+   "Boses ni Twisty: parang chipmunk na siya. Mapapalitan ito sa Settings"
   ]
  }
 }
