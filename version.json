@@ -1,16 +1,20 @@
 {
- "version": "1.9.11",
- "file": "apk/Twistora-v1.9.11.apk",
- "sha256": "5e3996e39635ab104b236cafe5388dff21103c6bd009b9ead0aaca65d2c615df",
- "size": 683759,
+ "version": "1.9.12",
+ "file": "apk/Twistora-v1.9.12.apk",
+ "sha256": "1041e20aedc89ed248d22ab99abeacbea332f2ae14311a0a9c044a2b19067e10",
+ "size": 684431,
  "notes": {
   "en": [
    "Algorithm in Scan: scan your cube to see which F2L, OLL or PLL to use",
-   "Report a problem: opens our Messenger chat right away"
+   "Camera scan: reads cubes with a logo or a picture on them",
+   "Report a problem: opens our Messenger chat right away",
+   "Finger tricks: the voice now names the finger on Normal speed too"
   ],
   "tl": [
    "Algorithm sa Scan: I-scan ang cube para makita kung aling F2L, OLL o PLL ang gagamitin",
-   "Mag-report ng problema: diretso na sa Messenger chat namin"
+   "Camera scan: nababasa na ang cube na may logo o larawan",
+   "Mag-report ng problema: diretso na sa Messenger chat namin",
+   "Finger tricks: sinasabi na rin ng boses ang daliri kahit sa Normal na bilis"
   ]
  }
 }
