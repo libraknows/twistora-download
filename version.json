@@ -1,20 +1,22 @@
 {
- "version": "1.7.9",
- "file": "apk/Twistora-v1.7.9.apk",
- "sha256": "4144416cc7d0abf702d252cb88a24a251cd272f25243d857b9fc8aa4d67b2b41",
- "size": 668231,
+ "version": "1.8.10",
+ "file": "apk/Twistora-v1.8.10.apk",
+ "sha256": "36753b2d9d41bbee00e4d8eab071493bd067f4c6d5bcf84372a8a15dec938742",
+ "size": 680490,
  "notes": {
   "en": [
-   "Finger tricks: 3D hands show which finger does each turn",
-   "Show fingers on every PLL, OLL and 2-look case",
-   "See the hands from the front or the back, slow or fast, one turn at a time",
-   "Cross Trainer: plan the white cross, then see the shortest way"
+   "Review: learn algorithms a few at a time. Each one comes back just before you forget it",
+   "What's new: see what this version added or changed, any time from the menu",
+   "Share Twistora: a QR code and a link for your friends",
+   "Report a problem: tell us on Facebook when something is wrong",
+   "After an update: the window now shows what was added and what was changed"
   ],
   "tl": [
-   "Finger tricks: ipapakita ng 3D na kamay kung aling daliri ang iikot",
-   "Ipakita ang daliri sa bawat PLL, OLL at 2-look",
-   "Tingnan ang kamay mula sa harap o likod, mabagal o mabilis, isa-isang ikot",
-   "Cross Trainer: planuhin ang white cross, tapos tingnan ang pinakamaikling paraan"
+   "Review: pakonti-konting pag-aaral ng algorithm. Bumabalik ang bawat isa bago mo makalimutan",
+   "Ano ang bago: tingnan sa menu kung ano ang nadagdag o nabago sa version na ito, kahit kailan",
+   "I-share ang Twistora: QR code at link para sa mga kaibigan mo",
+   "Mag-report ng problema: sabihin sa amin sa Facebook kapag may mali",
+   "Pagka-update: hiwalay na sa window ang nadagdag at ang nabago"
   ]
  }
 }
