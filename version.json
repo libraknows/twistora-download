@@ -1,22 +1,16 @@
 {
- "version": "1.8.10",
- "file": "apk/Twistora-v1.8.10.apk",
- "sha256": "36753b2d9d41bbee00e4d8eab071493bd067f4c6d5bcf84372a8a15dec938742",
- "size": 680490,
+ "version": "1.9.11",
+ "file": "apk/Twistora-v1.9.11.apk",
+ "sha256": "5e3996e39635ab104b236cafe5388dff21103c6bd009b9ead0aaca65d2c615df",
+ "size": 683759,
  "notes": {
   "en": [
-   "Review: learn algorithms a few at a time. Each one comes back just before you forget it",
-   "What's new: see what this version added or changed, any time from the menu",
-   "Share Twistora: a QR code and a link for your friends",
-   "Report a problem: tell us on Facebook when something is wrong",
-   "After an update: the window now shows what was added and what was changed"
+   "Algorithm in Scan: scan your cube to see which F2L, OLL or PLL to use",
+   "Report a problem: opens our Messenger chat right away"
   ],
   "tl": [
-   "Review: pakonti-konting pag-aaral ng algorithm. Bumabalik ang bawat isa bago mo makalimutan",
-   "Ano ang bago: tingnan sa menu kung ano ang nadagdag o nabago sa version na ito, kahit kailan",
-   "I-share ang Twistora: QR code at link para sa mga kaibigan mo",
-   "Mag-report ng problema: sabihin sa amin sa Facebook kapag may mali",
-   "Pagka-update: hiwalay na sa window ang nadagdag at ang nabago"
+   "Algorithm sa Scan: I-scan ang cube para makita kung aling F2L, OLL o PLL ang gagamitin",
+   "Mag-report ng problema: diretso na sa Messenger chat namin"
   ]
  }
 }
