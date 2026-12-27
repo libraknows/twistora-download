@@ -1,20 +1,20 @@
 {
- "version": "1.9.12",
- "file": "apk/Twistora-v1.9.12.apk",
- "sha256": "1041e20aedc89ed248d22ab99abeacbea332f2ae14311a0a9c044a2b19067e10",
- "size": 684431,
+ "version": "1.10.13",
+ "file": "apk/Twistora-v1.10.13.apk",
+ "sha256": "eb1d0e63c543cbe491b5575bcacd0610993c195669a09dd435590b1c88584407",
+ "size": 693499,
  "notes": {
   "en": [
-   "Algorithm in Scan: scan your cube to see which F2L, OLL or PLL to use",
-   "Camera scan: reads cubes with a logo or a picture on them",
-   "Report a problem: opens our Messenger chat right away",
-   "Finger tricks: the voice now names the finger on Normal speed too"
+   "Learn from scratch: seven steps from a mixed cube to a solved one, with questions about what you see",
+   "Set it up: put any algorithm on your solved cube, then practice it",
+   "Finger tricks: the voice now says the turn too, not only the finger",
+   "Tagalog voice: says \"itaas\" instead of \"iangat\""
   ],
   "tl": [
-   "Algorithm sa Scan: I-scan ang cube para makita kung aling F2L, OLL o PLL ang gagamitin",
-   "Camera scan: nababasa na ang cube na may logo o larawan",
-   "Mag-report ng problema: diretso na sa Messenger chat namin",
-   "Finger tricks: sinasabi na rin ng boses ang daliri kahit sa Normal na bilis"
+   "Matuto mula sa umpisa: pitong hakbang mula magulo hanggang buo, may tanong kung ano ang nakikita mo",
+   "Ihanda ang case: ilagay sa buong cube ang kahit aling algorithm, saka i-practice",
+   "Finger tricks: sinasabi na rin ng boses ang ikot, hindi lang ang daliri",
+   "Boses na Tagalog: \"Itaas\" na ang sinasabi, hindi na \"iangat\""
   ]
  }
 }
