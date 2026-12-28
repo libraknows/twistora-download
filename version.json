@@ -1,20 +1,18 @@
 {
- "version": "1.14.17",
- "file": "apk/Twistora-v1.14.17.apk",
- "sha256": "ab7fb377188693cf3e018252eaa1b07b19fab2974c0111caae0bebc40f81ce52",
- "size": 697187,
+ "version": "1.15.18",
+ "file": "apk/Twistora-v1.15.18.apk",
+ "sha256": "939a2ff2b0b6ddbbc00a3c2f0ceb793690e78296ee15defe60d53a830866ee79",
+ "size": 701486,
  "notes": {
   "en": [
-   "Trainer: shows the case and the turns that solve it at once",
-   "Review: asks for the turns from memory. No set-up needed",
-   "Pattern names: stay in English when the app is in Tagalog",
-   "Voice: says turns and perms by letter, like R prime and U A perm"
+   "Virtual cube: a cube on the screen. Turn it by touch or with the buttons",
+   "Scan: now called Basic for beginners and Advanced for algorithms",
+   "Voice: reads perm names more clearly in Tagalog"
   ],
   "tl": [
-   "Trainer: ipinapakita agad ang case at ang mga ikot na sagot",
-   "Review: tinatanong ang mga ikot mula sa alaala. Walang kailangang ihanda",
-   "Pangalan ng patterns: English na rin kahit Tagalog ang app",
-   "Boses: binabasa nang letra ang ikot at perm, gaya ng R prime at U A perm"
+   "Virtual cube: cube sa screen. Iikot sa touch o sa mga button",
+   "Scan: Basic na ang tawag sa pang-beginner at Advanced sa mga algorithm",
+   "Boses: mas malinaw ang basa sa pangalan ng mga perm"
   ]
  }
 }
