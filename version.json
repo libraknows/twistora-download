@@ -1,20 +1,16 @@
 {
- "version": "1.16.19",
- "file": "apk/Twistora-v1.16.19.apk",
- "sha256": "da0a569e95d347db5b90685f6f0adf70d6e44d3c70a0d8569975d25bb2db0c54",
- "size": 705478,
+ "version": "1.17.20",
+ "file": "apk/Twistora-v1.17.20.apk",
+ "sha256": "6eae299fcef312d1479357854f22fb52d187c62169aad9ef15eab14100d34cd7",
+ "size": 710387,
  "notes": {
   "en": [
-   "My turn: turn any algorithm yourself on the virtual cube",
-   "OLL chart: finds your case in two questions",
-   "Virtual cube: the next button lights up while it teaches, and you can stop the time",
-   "Voice: reads every perm by letter in Tagalog"
+   "Cross lessons: three easy moves, then advanced ideas up to the X-cross",
+   "Twisty: no longer goes quiet in the middle of a lesson"
   ],
   "tl": [
-   "Ako naman: ikaw ang iikot ng kahit anong algorithm sa virtual cube",
-   "OLL chart: hinahanap ang case mo sa dalawang tanong",
-   "Virtual cube: umiilaw ang susunod na button habang nagtuturo, at puwede nang ihinto ang oras",
-   "Boses: letra na ang basa sa lahat ng perm"
+   "Mga cross lesson: tatlong madaling galaw, tapos mga advanced hanggang X-cross",
+   "Twisty: hindi na natatahimik sa gitna ng lesson"
   ]
  }
 }
