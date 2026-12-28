@@ -1,16 +1,20 @@
 {
- "version": "1.13.16",
- "file": "apk/Twistora-v1.13.16.apk",
- "sha256": "5c9489743f8ed2e7eff88997be05f76849b875abc41775e7a5dda0027f30ea6a",
- "size": 697079,
+ "version": "1.14.17",
+ "file": "apk/Twistora-v1.14.17.apk",
+ "sha256": "ab7fb377188693cf3e018252eaa1b07b19fab2974c0111caae0bebc40f81ce52",
+ "size": 697187,
  "notes": {
   "en": [
-   "PLL chart: see what each side of the 21 perms looks like",
-   "Twisty's voice: he now sounds like a chipmunk. You can change it in Settings"
+   "Trainer: shows the case and the turns that solve it at once",
+   "Review: asks for the turns from memory. No set-up needed",
+   "Pattern names: stay in English when the app is in Tagalog",
+   "Voice: says turns and perms by letter, like R prime and U A perm"
   ],
   "tl": [
-   "PLL chart: tingnan ang itsura ng bawat side ng 21 perm",
-   "Boses ni Twisty: parang chipmunk na siya. Mapapalitan ito sa Settings"
+   "Trainer: ipinapakita agad ang case at ang mga ikot na sagot",
+   "Review: tinatanong ang mga ikot mula sa alaala. Walang kailangang ihanda",
+   "Pangalan ng patterns: English na rin kahit Tagalog ang app",
+   "Boses: binabasa nang letra ang ikot at perm, gaya ng R prime at U A perm"
   ]
  }
 }
