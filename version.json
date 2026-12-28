@@ -1,16 +1,14 @@
 {
- "version": "1.17.20",
- "file": "apk/Twistora-v1.17.20.apk",
- "sha256": "6eae299fcef312d1479357854f22fb52d187c62169aad9ef15eab14100d34cd7",
- "size": 710387,
+ "version": "1.18.21",
+ "file": "apk/Twistora-v1.18.21.apk",
+ "sha256": "d4383faf96de206479822c184f169ea8c59fcf5e29f1db6f484df1e753a23445",
+ "size": 711391,
  "notes": {
   "en": [
-   "Cross lessons: three easy moves, then advanced ideas up to the X-cross",
-   "Twisty: no longer goes quiet in the middle of a lesson"
+   "Share picture: shows the mixed cube and the solved cube with your time, and a QR code to get the app"
   ],
   "tl": [
-   "Mga cross lesson: tatlong madaling galaw, tapos mga advanced hanggang X-cross",
-   "Twisty: hindi na natatahimik sa gitna ng lesson"
+   "Picture na ibinabahagi: makikita na ang magulo at ang buong cube kasama ang oras mo, at may QR code para makuha ang app"
   ]
  }
 }
