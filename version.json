@@ -1,18 +1,20 @@
 {
- "version": "1.15.18",
- "file": "apk/Twistora-v1.15.18.apk",
- "sha256": "939a2ff2b0b6ddbbc00a3c2f0ceb793690e78296ee15defe60d53a830866ee79",
- "size": 701486,
+ "version": "1.16.19",
+ "file": "apk/Twistora-v1.16.19.apk",
+ "sha256": "da0a569e95d347db5b90685f6f0adf70d6e44d3c70a0d8569975d25bb2db0c54",
+ "size": 705478,
  "notes": {
   "en": [
-   "Virtual cube: a cube on the screen. Turn it by touch or with the buttons",
-   "Scan: now called Basic for beginners and Advanced for algorithms",
-   "Voice: reads perm names more clearly in Tagalog"
+   "My turn: turn any algorithm yourself on the virtual cube",
+   "OLL chart: finds your case in two questions",
+   "Virtual cube: the next button lights up while it teaches, and you can stop the time",
+   "Voice: reads every perm by letter in Tagalog"
   ],
   "tl": [
-   "Virtual cube: cube sa screen. Iikot sa touch o sa mga button",
-   "Scan: Basic na ang tawag sa pang-beginner at Advanced sa mga algorithm",
-   "Boses: mas malinaw ang basa sa pangalan ng mga perm"
+   "Ako naman: ikaw ang iikot ng kahit anong algorithm sa virtual cube",
+   "OLL chart: hinahanap ang case mo sa dalawang tanong",
+   "Virtual cube: umiilaw ang susunod na button habang nagtuturo, at puwede nang ihinto ang oras",
+   "Boses: letra na ang basa sa lahat ng perm"
   ]
  }
 }
