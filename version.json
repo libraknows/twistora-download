@@ -1,14 +1,20 @@
 {
- "version": "1.18.21",
- "file": "apk/Twistora-v1.18.21.apk",
- "sha256": "d4383faf96de206479822c184f169ea8c59fcf5e29f1db6f484df1e753a23445",
- "size": 711391,
+ "version": "1.19.22",
+ "file": "apk/Twistora-v1.19.22.apk",
+ "sha256": "2c0e252986d877fd29c156ccb0b655f29ba0e59e07031d60c36b2d9c4006d85f",
+ "size": 714395,
  "notes": {
   "en": [
-   "Share picture: shows the mixed cube and the solved cube with your time, and a QR code to get the app"
+   "Timer: bigger buttons, and stopping the time no longer opens History",
+   "History: sort your solves by date or by time",
+   "Updates: a new version shows on the Timer by itself",
+   "OLL: compare the cases, and see which to learn first"
   ],
   "tl": [
-   "Picture na ibinabahagi: makikita na ang magulo at ang buong cube kasama ang oras mo, at may QR code para makuha ang app"
+   "Timer: mas malalaking pindutan, at hindi na nabubuksan ang History pag inihinto ang oras",
+   "History: pagsunurin ang mga solve ayon sa petsa o oras",
+   "Update: kusang lalabas sa Timer kapag may bagong version",
+   "OLL: ihambing ang mga case, at alamin ang uunahin"
   ]
  }
 }
